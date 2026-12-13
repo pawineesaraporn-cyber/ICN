@@ -1,0 +1,747 @@
+<!DOCTYPE html><html lang="th"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>แดชบอร์ดสรุปผล Real-time — โรงพยาบาลราชธานีหนองแค ICWN</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="138f7abcaf936acd===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#047857',
+        'on-success': '#FFFFFF',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#064E3B',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#005D90',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0077B6',
+        'light-on-primary-container': '#F3F7FF',
+        'light-secondary': '#006B5F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#76F4E0',
+        'light-on-secondary-container': '#005047',
+        'light-tertiary': '#943F00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBCA',
+        'light-on-tertiary-container': '#552100',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FF',
+        'light-on-background': '#181C20',
+        'light-surface': '#F7F9FF',
+        'light-surface-dim': '#D7DAE0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F4F9',
+        'light-surface-container': '#EBEEF4',
+        'light-surface-container-high': '#E6E8EE',
+        'light-surface-container-highest': '#E0E2E8',
+        'light-on-surface': '#181C20',
+        'light-surface-variant': '#DCE3EE',
+        'light-on-surface-variant': '#404850',
+        'light-outline': '#707881',
+        'light-outline-variant': '#BFC7D1',
+        'light-inverse-surface': '#2D3135',
+        'light-inverse-on-surface': '#EEF1F6',
+        'light-inverse-primary': '#94CCFF',
+        'dark-primary': '#94CCFF',
+        'dark-on-primary': '#003352',
+        'dark-primary-container': '#0077B6',
+        'dark-on-primary-container': '#F3F7FF',
+        'dark-secondary': '#59DBC7',
+        'dark-on-secondary': '#003731',
+        'dark-secondary-container': '#005047',
+        'dark-on-secondary-container': '#76F4E0',
+        'dark-tertiary': '#FFB690',
+        'dark-on-tertiary': '#552100',
+        'dark-tertiary-container': '#783200',
+        'dark-on-tertiary-container': '#FFDBCA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101418',
+        'dark-on-background': '#E0E2E8',
+        'dark-surface': '#101418',
+        'dark-surface-dim': '#101418',
+        'dark-surface-bright': '#36393E',
+        'dark-surface-container-lowest': '#0B0F12',
+        'dark-surface-container-low': '#181C20',
+        'dark-surface-container': '#1C2024',
+        'dark-surface-container-high': '#272A2F',
+        'dark-surface-container-highest': '#31353A',
+        'dark-on-surface': '#E0E2E8',
+        'dark-surface-variant': '#404850',
+        'dark-on-surface-variant': '#BFC7D1',
+        'dark-outline': '#8A919B',
+        'dark-outline-variant': '#404850',
+        'dark-inverse-surface': '#E0E2E8',
+        'dark-inverse-on-surface': '#2D3135',
+        'dark-inverse-primary': '#006399',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Prompt"', 'sans-serif'],
+        'headline': ['"Prompt"', 'sans-serif'],
+        'title': ['"Prompt"', 'sans-serif'],
+        'body': ['"Noto Sans Thai"', 'sans-serif'],
+        'label': ['"Noto Sans Thai"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '50px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600&amp;family=Noto+Sans+Thai:wght@400;500;600;700&amp;family=Prompt:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top App Shell Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-[1360px] mx-auto px-gutter-md lg:px-gutter-lg py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-md">
+        <!-- Brand & Hospital Identity -->
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-11 h-11 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">health_and_safety</span>
+          </div>
+          <div>
+            <div class="flex items-center gap-gutter-sm flex-wrap">
+              <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">ICWN Ratchathani</span>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">visibility</span>
+                <span data-design-text-token="label-md">สิทธิ์: บุคคลทั่วไป</span>
+              </span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">โรงพยาบาลราชธานีหนองแค · ระบบเฝ้าระวังการติดเชื้อ</p>
+          </div>
+        </div>
+
+        <!-- Primary Navigation (Desktop & Tablet) -->
+        <nav aria-label="เมนูหลัก" class="hidden md:flex items-center gap-gutter-xs bg-light-surface-container-low p-gutter-xs rounded-full border border-light-outline-variant">
+          <a href="#dashboard" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg">แดชบอร์ด Real-time</span>
+          </a>
+          <button type="button" onclick="openRoleModal()" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit_note</span>
+            <span data-design-text-token="label-lg">บันทึกตัวชี้วัด</span>
+          </button>
+          <a href="#video-library" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">clean_hands</span>
+            <span data-design-text-token="label-lg">ล้างมือ &amp; วิดีโอ</span>
+          </a>
+        </nav>
+
+        <!-- Role Login Action -->
+        <div class="flex items-center gap-gutter-sm">
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="openRoleModal()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md lg:px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">login</span>
+            <span data-design-text-token="label-lg">เข้าสู่ระบบ ICWN / ICN</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="dashboard" class="flex-1 max-w-[1360px] w-full mx-auto px-gutter-md lg:px-gutter-lg py-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Hero Welcome Banner with 2D Chibi Mascot -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
+        <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-md">
+              <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">sensors</span>
+              <span data-design-text-token="label-md">รายงานสถานการณ์ Real-time</span>
+            </span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">อัปเดตล่าสุด: 11 ธ.ค. 2569 · 15:56 น.</span>
+          </div>
+
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+            สรุปสถานการณ์ป้องกันการติดเชื้อ โรงพยาบาลราชธานีหนองแค
+          </h1>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+            ติดตามตัวชี้วัดคุณภาพ IPC รายเดือน 7 ด้าน และอัตราการล้างมือ 5 Moment / 7 ขั้นตอน ครบทั้ง 10 หน่วยงานแบบโปร่งใสและเข้าใจง่าย
+          </p>
+
+          <!-- Top 4 Glanceable KPIs -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-md pt-gutter-xs">
+            <div class="bg-light-surface-container-low rounded-md p-gutter-md border border-light-outline-variant">
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">แผนกที่เฝ้าระวัง</p>
+              <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">10 แผนก</p>
+            </div>
+            <div class="bg-success-container/50 rounded-md p-gutter-md border border-light-outline-variant">
+              <p data-design-text-token="label-md" class="font-label text-label-md text-on-success-container">ล้างมือรวม (เดือนนี้)</p>
+              <p id="kpi-hand-hygiene" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-success tabular-nums">92.4%</p>
+            </div>
+            <div class="bg-light-tertiary-container/50 rounded-md p-gutter-md border border-light-outline-variant">
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-tertiary-container">ติดเชื้อยืนยัน IPC</p>
+              <p id="kpi-infections" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-tertiary tabular-nums">3 ราย</p>
+            </div>
+            <div class="bg-light-secondary-container/50 rounded-md p-gutter-md border border-light-outline-variant">
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-secondary-container">สรุปล้างมือรายปี 69</p>
+              <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-secondary tabular-nums">90.8%</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2D Chibi Nurse Mascot Card -->
+        <div class="lg:col-span-4 flex flex-col items-center justify-center bg-light-surface-container-low rounded-md p-gutter-md border border-light-outline-variant gap-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCqysNqUt_QLLQVksUaNvaXUPkfXgW98O2eI6yAuvNcL8pYDQlGmTF8wiv6-7HQq3hGDs4TxQ6scwwDyWajViJTZzSS6ip2VmnpTr9w1DXuLH1MdWnPCAnOaACeayfqY0ci9HUPCpgd9XjMAIWjJ19lMjSOZfJfktSss8oJodZeCTttkRPJEsYr1b2kwlafmIjavGPo_o7jbyuiMRrNYDD4dEOK__TZvuTNgSNcGpJXpsndnqGN-pKomB3TiIg" alt="ตัวการ์ตูนพยาบาล Chibi รณรงค์ป้องกันการแพร่กระจายเชื้อ" class="w-48 h-48 lg:w-56 lg:h-56 object-cover rounded-md border border-light-outline-variant" data-stitch-original-src="219e934b2c468563===../../images/chibi_nurse_welcome.jpg">
+          <div class="text-center">
+            <p data-design-text-token="title-md" class="font-title text-title-md text-light-primary">น้องไอซี (ICWN Mascot)</p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">“มือสะอาด ปลอดภัย ห่างไกลเชื้อดื้อยาค่ะ!”</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Department Filter Bar (10 Wards) -->
+      <section aria-label="เลือกดูตามหน่วยงาน" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">apartment</span>
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">เลือกดูข้อมูลรายหน่วยงาน (10 แผนก)</h2>
+          </div>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">ประจำเดือนธันวาคม 2569</span>
+        </div>
+
+        <div id="ward-chips" class="flex flex-wrap items-center gap-gutter-sm">
+          <!-- Populated & interactive via JS -->
+          <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" onclick="selectWard(&#39;ALL&#39;, this)" class="ward-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change">
+            <span data-design-text-token="label-md">ทุกแผนก (10)</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" type="button" onclick="selectWard(&#39;ER&#39;, this)" class="ward-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-md">ER</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" type="button" onclick="selectWard(&#39;OPD 1&#39;, this)" class="ward-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-md">OPD 1</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" type="button" onclick="selectWard(&#39;OPD 2&#39;, this)" class="ward-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-md">OPD 2</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" type="button" onclick="selectWard(&#39;OPD 4&#39;, this)" class="ward-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-md">OPD 4</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" type="button" onclick="selectWard(&#39;ICU&#39;, this)" class="ward-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-md">ICU</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" type="button" onclick="selectWard(&#39;Cath Lab&#39;, this)" class="ward-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Cath Lab</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" type="button" onclick="selectWard(&#39;OR/ANS&#39;, this)" class="ward-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-md">OR/ANS</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" type="button" onclick="selectWard(&#39;LR&#39;, this)" class="ward-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-md">LR</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" type="button" onclick="selectWard(&#39;NS&#39;, this)" class="ward-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-md">NS</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" type="button" onclick="selectWard(&#39;IPD 6B&#39;, this)" class="ward-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-md">IPD 6B</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Main Grid: 7 Priority Indicators + Confirmed Cases -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+        <!-- Left 7 Cols: 7 Monthly IPC Indicators (Ordered by Priority) -->
+        <section class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <div>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">ตัวชี้วัดการติดเชื้อรายเดือน (เรียงตามความสำคัญ)</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">นับยอดเฉพาะเคสที่ผ่านการยืนยันจากพยาบาล ICN ตามหลัก IPC</p>
+            </div>
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-md">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+              <span data-design-text-token="label-md">ยืนยันตามหลัก IPC</span>
+            </span>
+          </div>
+
+          <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto border border-light-outline-variant rounded-md">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                <tr>
+                  <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant">
+                    <span data-design-text-token="label-md">ลำดับ / ตัวชี้วัด</span>
+                  </th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant">
+                    <span data-design-text-token="label-md">จำนวน (ราย)</span>
+                  </th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant">
+                    <span data-design-text-token="label-md">เกณฑ์มาตรฐาน</span>
+                  </th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant">
+                    <span data-design-text-token="label-md">สถานะ</span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody id="indicators-tbody" class="divide-y divide-light-outline-variant">
+                <!-- Rows rendered dynamically -->
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Right 5 Cols: Confirmed Infection Case Details (Pathogen, Date Found, Treatment Date, ICN Verified) -->
+        <section class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">เคสติดเชื้อที่ยืนยันแล้ว</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">ระบุชนิดเชื้อ วันที่พบ และวันที่เริ่มให้การรักษา</p>
+            </div>
+            <span class="material-symbols-outlined text-light-tertiary text-headline-md" aria-hidden="true">biotech</span>
+          </div>
+
+          <div id="confirmed-cases-list" class="flex flex-col gap-gutter-sm">
+            <!-- Rendered dynamically -->
+          </div>
+        </section>
+      </div>
+
+      <!-- Hand Hygiene Section (5 Moments & 7 Steps + Staff Breakdown + Yearly Summary) -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
+        <div class="lg:col-span-4 flex flex-col items-center justify-center bg-light-secondary-container/30 rounded-md p-gutter-md border border-light-outline-variant gap-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDhcur8Do5cvbSLu77gy1KcR9JBgfOlAB9TvsKDnlns_MOFk1IkVi55SBkPpzYnVmkAL8nURNJSuNnKRp1IEw8MSCEioQvD6dmlUptJUnifCoTGIapLtBMvfhlpa0k-2a9GCZzzkN8VTAAF-jSBhfxd4ZsN8Ob3y2rEA4HaJtNxus3zx1rFDmqO59vJqh4cJI4cCK--jk9h8DPgr5IV81jNNlBikmKn4fI0wedCKsJQbMBpUohw1iiMNDppmg" alt="ตัวการ์ตูนพยาบาล Chibi ล้างมือ 7 ขั้นตอนด้วยสบู่" class="w-44 h-44 object-cover rounded-md border border-light-outline-variant" data-stitch-original-src="1f201a9e5d1ae3c8===../../images/chibi_hand_washing.jpg">
+          <div class="text-center">
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-secondary">ประเมินการล้างมือ 5 Moment &amp; 7 ขั้นตอน</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">คิดเป็นเปอร์เซ็นต์แยกตามตำแหน่งและสรุปผลรายปี</p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">อัตราการล้างมือแยกตามกลุ่มบุคลากร (เดือนธันวาคม vs รายปี)</h2>
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">
+              <span data-design-text-token="label-md">เป้าหมาย IPC ≥ 85%</span>
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+            <!-- RN -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">พยาบาลวิชาชีพ</span>
+                <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">medical_services</span>
+              </div>
+              <p id="hh-rn" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">94.8%</p>
+              <div class="w-full h-2.5 bg-light-surface-container-highest rounded-full overflow-hidden">
+                <div id="hh-rn-bar" class="h-full bg-light-primary rounded-full" style="width: 94.8%;"></div>
+              </div>
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">เฉลี่ยรายปี 2569: 93.1%</p>
+            </article>
+
+            <!-- PN -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">ผู้ช่วยพยาบาล</span>
+                <span class="material-symbols-outlined text-light-secondary text-title-lg" aria-hidden="true">vaccines</span>
+              </div>
+              <p id="hh-pn" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-secondary tabular-nums">91.2%</p>
+              <div class="w-full h-2.5 bg-light-surface-container-highest rounded-full overflow-hidden">
+                <div id="hh-pn-bar" class="h-full bg-light-secondary rounded-full" style="width: 91.2%;"></div>
+              </div>
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">เฉลี่ยรายปี 2569: 89.5%</p>
+            </article>
+
+            <!-- NA -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">พนักงานช่วยเหลือผู้ป่วย</span>
+                <span class="material-symbols-outlined text-light-tertiary text-title-lg" aria-hidden="true">support_agent</span>
+              </div>
+              <p id="hh-na" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-tertiary tabular-nums">88.5%</p>
+              <div class="w-full h-2.5 bg-light-surface-container-highest rounded-full overflow-hidden">
+                <div id="hh-na-bar" class="h-full bg-light-tertiary rounded-full" style="width: 88.5%;"></div>
+              </div>
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">เฉลี่ยรายปี 2569: 87.2%</p>
+            </article>
+          </div>
+
+          <!-- 5 Moments Mini Strip -->
+          <div class="grid grid-cols-2 sm:grid-cols-5 gap-gutter-sm pt-gutter-xs">
+            <div class="bg-light-surface-container rounded-sm p-gutter-sm text-center">
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">1. ก่อนสัมผัสผู้ป่วย</p>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-success tabular-nums">94%</p>
+            </div>
+            <div class="bg-light-surface-container rounded-sm p-gutter-sm text-center">
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">2. ก่อนทำหัตถการ</p>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-success tabular-nums">96%</p>
+            </div>
+            <div class="bg-light-surface-container rounded-sm p-gutter-sm text-center">
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">3. หลังสัมผัสสารคัดหลั่ง</p>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-success tabular-nums">98%</p>
+            </div>
+            <div class="bg-light-surface-container rounded-sm p-gutter-sm text-center">
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">4. หลังสัมผัสผู้ป่วย</p>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-success tabular-nums">91%</p>
+            </div>
+            <div class="bg-warning-container rounded-sm p-gutter-sm text-center col-span-2 sm:col-span-1">
+              <p data-design-text-token="label-md" class="font-label text-label-md text-on-warning-container">5. หลังสัมผัสสิ่งแวดล้อม</p>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-on-warning-container tabular-nums">84%</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Video Library Section (Watch Uploaded Hand-Hygiene Videos) -->
+      <section id="video-library" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+          <div>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">คลังวิดีโอสาธิตการล้างมือและป้องกันการติดเชื้อ</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">วิดีโอที่อัปโหลดโดยทีม ICWN / ICN สามารถเปิดรับชมย้อนหลังได้ตลอดเวลา</p>
+          </div>
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-md">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">video_library</span>
+            <span data-design-text-token="label-md">3 วิดีโอพร้อมรับชม</span>
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-low border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between">
+            <div>
+              <div class="relative">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAes93JbeuZgWSl7MU0CWy4MqsRA9flreVkbomiNebDceGPKFcAXSPNstoC4fkvcGoV_FBRVRdElq6GwLI41wbVd4V79rgmDABp3r__oTu2fZxV2OZ5lH2MfKMd-WkQgfGKvbNnQhNG-SQ-5cJEm0jk80AUWfAXV-Ab51E3t63X9uGIEOJywi4MLU_IfaocYEEdCEyZ1DKcbTK6zPzh7x5cVxNEWt1HSOtDqyXT9H30KPkLaJt9cxtDZFde" alt="วิดีโอสาธิตการล้างมือ 7 ขั้นตอน" class="w-full h-44 object-cover" data-stitch-original-src="d707abaa690e80b2===../../images/chibi_video_guide.jpg">
+                <span class="absolute bottom-2 right-2 px-gutter-sm py-gutter-xs rounded-sm bg-light-inverse-surface text-light-inverse-on-surface font-mono text-mono-md tabular-nums">02:45</span>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">สาธิตการล้างมือ 7 ขั้นตอน</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">อัปโหลดโดย ICN · สำหรับบุคลากรและผู้มาเยี่ยม</p>
+              </div>
+            </div>
+            <footer class="p-gutter-md pt-0 flex justify-end">
+              <button type="button" onclick="openVideoModal(&#39;สาธิตการล้างมือ 7 ขั้นตอน (02:45)&#39;)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_arrow</span>
+                <span data-design-text-token="label-lg">รับชมวิดีโอ</span>
+              </button>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-low border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between">
+            <div>
+              <div class="relative">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDhcur8Do5cvbSLu77gy1KcR9JBgfOlAB9TvsKDnlns_MOFk1IkVi55SBkPpzYnVmkAL8nURNJSuNnKRp1IEw8MSCEioQvD6dmlUptJUnifCoTGIapLtBMvfhlpa0k-2a9GCZzzkN8VTAAF-jSBhfxd4ZsN8Ob3y2rEA4HaJtNxus3zx1rFDmqO59vJqh4cJI4cCK--jk9h8DPgr5IV81jNNlBikmKn4fI0wedCKsJQbMBpUohw1iiMNDppmg" alt="5 Moments การล้างมือในหอผู้ป่วย" class="w-full h-44 object-cover" data-stitch-original-src="1f201a9e5d1ae3c8===../../images/chibi_hand_washing.jpg">
+                <span class="absolute bottom-2 right-2 px-gutter-sm py-gutter-xs rounded-sm bg-light-inverse-surface text-light-inverse-on-surface font-mono text-mono-md tabular-nums">03:18</span>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">5 Moments ในหอผู้ป่วย ICU</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">อัปโหลดโดย ICWN ICU · อัปเดต ธ.ค. 2569</p>
+              </div>
+            </div>
+            <footer class="p-gutter-md pt-0 flex justify-end">
+              <button type="button" onclick="openVideoModal(&#39;5 Moments ในหอผู้ป่วย ICU (03:18)&#39;)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_arrow</span>
+                <span data-design-text-token="label-lg">รับชมวิดีโอ</span>
+              </button>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-low border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between">
+            <div>
+              <div class="relative">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCqysNqUt_QLLQVksUaNvaXUPkfXgW98O2eI6yAuvNcL8pYDQlGmTF8wiv6-7HQq3hGDs4TxQ6scwwDyWajViJTZzSS6ip2VmnpTr9w1DXuLH1MdWnPCAnOaACeayfqY0ci9HUPCpgd9XjMAIWjJ19lMjSOZfJfktSss8oJodZeCTttkRPJEsYr1b2kwlafmIjavGPo_o7jbyuiMRrNYDD4dEOK__TZvuTNgSNcGpJXpsndnqGN-pKomB3TiIg" alt="การป้องกันเชื้อดื้อยา MDRO" class="w-full h-44 object-cover" data-stitch-original-src="219e934b2c468563===../../images/chibi_nurse_welcome.jpg">
+                <span class="absolute bottom-2 right-2 px-gutter-sm py-gutter-xs rounded-sm bg-light-inverse-surface text-light-inverse-on-surface font-mono text-mono-md tabular-nums">04:10</span>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">แนวทางป้องกันเชื้อดื้อยา (MDRO)</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">อัปโหลดโดย ICN · มาตรฐาน Contact Precaution</p>
+              </div>
+            </div>
+            <footer class="p-gutter-md pt-0 flex justify-end">
+              <button type="button" onclick="openVideoModal(&#39;แนวทางป้องกันเชื้อดื้อยา MDRO (04:10)&#39;)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_arrow</span>
+                <span data-design-text-token="label-lg">รับชมวิดีโอ</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface-container-low border-t border-light-outline-variant py-gutter-md px-gutter-md lg:px-gutter-lg">
+      <div class="max-w-[1360px] mx-auto flex flex-wrap items-center justify-between gap-gutter-sm">
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+          งานป้องกันและควบคุมการติดเชื้อ (ICWN / ICN) · โรงพยาบาลราชธานีหนองแค
+        </p>
+        <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">
+          การเข้าถึง 3 ระดับ: บุคคลทั่วไป · ICWN · ICN
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Role Access Modal (3 Levels Info) -->
+  <div id="role-modal" class="hidden fixed inset-0 z-50 bg-light-inverse-surface/60 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="role-modal-title">
+    <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg max-w-lg w-full p-gutter-lg shadow-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h3 id="role-modal-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">ระดับสิทธิ์การเข้าถึงระบบ</h3>
+        <button type="button" onclick="closeRoleModal()" aria-label="ปิดหน้าต่าง" class="w-9 h-9 rounded-full bg-light-surface-container flex items-center justify-center text-light-on-surface hover:bg-light-surface-container-high">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="p-gutter-md rounded-md bg-light-secondary-container/40 border border-light-secondary">
+          <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-secondary-container">1. บุคคลทั่วไป (กำลังใช้งาน)</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">ดูหน้าแดชบอร์ด Real-time และรับชมวิดีโอความรู้การล้างมือ</p>
+        </div>
+        <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant">
+          <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">2. ICWN (ตัวแทนหน่วยงาน)</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">ดูแดชบอร์ด + ลงข้อมูลตัวชี้วัด KPI รายเดือน + ลงข้อมูลล้างมือ + แจ้งเคสติดเชื้อ + อัปโหลดวิดีโอ</p>
+        </div>
+        <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant">
+          <p data-design-text-token="title-md" class="font-title text-title-md text-light-primary">3. ICN (พยาบาลควบคุมการติดเชื้อ)</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">สิทธิ์ครบทุกส่วน + ตรวจสอบและยืนยันการติดเชื้อจริงตามหลัก IPC</p>
+        </div>
+      </div>
+      <div class="flex justify-end">
+        <button type="button" onclick="closeRoleModal()" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">
+          <span data-design-text-token="label-lg">เข้าใจแล้ว</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Video Preview Modal -->
+  <div id="video-modal" class="hidden fixed inset-0 z-50 bg-light-inverse-surface/60 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="video-modal-title">
+    <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg max-w-xl w-full p-gutter-lg shadow-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h3 id="video-modal-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">กำลังเล่นวิดีโอ</h3>
+        <button type="button" onclick="closeVideoModal()" aria-label="ปิดวิดีโอ" class="w-9 h-9 rounded-full bg-light-surface-container flex items-center justify-center text-light-on-surface hover:bg-light-surface-container-high">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="bg-light-inverse-surface rounded-md h-64 flex flex-col items-center justify-center gap-gutter-sm text-light-inverse-on-surface p-gutter-md text-center">
+        <span class="material-symbols-outlined text-display-lg text-light-secondary-container" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_circle</span>
+        <p id="video-modal-name" data-design-text-token="title-md" class="font-title text-title-md">สาธิตการล้างมือ 7 ขั้นตอน</p>
+        <p data-design-text-token="body-md" class="font-body text-body-md opacity-80">วิดีโอพร้อมรับชมย้อนหลังได้ทุกเมื่อในระบบ ICWN</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const wardData = {
+      'ALL': {
+        hhTotal: '92.4%', rn: 94.8, pn: 91.2, na: 88.5, infections: 3,
+        indicators: [
+          { rank: 1, name: 'VAP (ปอดอักเสบจากเครื่องช่วยหายใจ)', count: 1, target: '0 ราย/เดือน', status: 'เฝ้าระวัง' },
+          { rank: 2, name: 'CLABSI (ติดเชื้อในกระแสเลือดจากสายสวน)', count: 0, target: '0 ราย/เดือน', status: 'ปลอดภัย' },
+          { rank: 3, name: 'Phlebitis (หลอดเลือดดำอักเสบ)', count: 1, target: '≤ 1 ราย/เดือน', status: 'เฝ้าระวัง' },
+          { rank: 4, name: 'SSI (ติดเชื้อที่แผลผ่าตัด)', count: 0, target: '0 ราย/เดือน', status: 'ปลอดภัย' },
+          { rank: 5, name: 'แผลกดทับระดับ 2 ขึ้นไป', count: 0, target: '0 ราย/เดือน', status: 'ปลอดภัย' },
+          { rank: 6, name: 'CAUTI (ติดเชื้อทางเดินปัสสาวะจากสายสวน)', count: 0, target: '0 ราย/เดือน', status: 'ปลอดภัย' },
+          { rank: 7, name: 'เชื้อดื้อยา (MDRO)', count: 1, target: '0 ราย/เดือน', status: 'เฝ้าระวัง' }
+        ],
+        cases: [
+          { ward: 'ICU', indicator: 'VAP', pathogen: 'Acinetobacter baumannii (XDR)', foundDate: '04 ธ.ค. 2569', treatDate: '04 ธ.ค. 2569', verified: 'ยืนยันโดย ICN' },
+          { ward: 'IPD 6B', indicator: 'Phlebitis', pathogen: 'Staphylococcus epidermidis', foundDate: '07 ธ.ค. 2569', treatDate: '07 ธ.ค. 2569', verified: 'ยืนยันโดย ICN' },
+          { ward: 'ICU', indicator: 'เชื้อดื้อยา (MDRO)', pathogen: 'CRE (Klebsiella pneumoniae)', foundDate: '09 ธ.ค. 2569', treatDate: '09 ธ.ค. 2569', verified: 'ยืนยันโดย ICN' }
+        ]
+      },
+      'ICU': {
+        hhTotal: '95.2%', rn: 96.5, pn: 94.0, na: 91.5, infections: 2,
+        indicators: [
+          { rank: 1, name: 'VAP (ปอดอักเสบจากเครื่องช่วยหายใจ)', count: 1, target: '0 ราย/เดือน', status: 'เฝ้าระวัง' },
+          { rank: 2, name: 'CLABSI (ติดเชื้อในกระแสเลือดจากสายสวน)', count: 0, target: '0 ราย/เดือน', status: 'ปลอดภัย' },
+          { rank: 3, name: 'Phlebitis (หลอดเลือดดำอักเสบ)', count: 0, target: '≤ 1 ราย/เดือน', status: 'ปลอดภัย' },
+          { rank: 4, name: 'SSI (ติดเชื้อที่แผลผ่าตัด)', count: 0, target: '0 ราย/เดือน', status: 'ปลอดภัย' },
+          { rank: 5, name: 'แผลกดทับระดับ 2 ขึ้นไป', count: 0, target: '0 ราย/เดือน', status: 'ปลอดภัย' },
+          { rank: 6, name: 'CAUTI (ติดเชื้อทางเดินปัสสาวะจากสายสวน)', count: 0, target: '0 ราย/เดือน', status: 'ปลอดภัย' },
+          { rank: 7, name: 'เชื้อดื้อยา (MDRO)', count: 1, target: '0 ราย/เดือน', status: 'เฝ้าระวัง' }
+        ],
+        cases: [
+          { ward: 'ICU', indicator: 'VAP', pathogen: 'Acinetobacter baumannii (XDR)', foundDate: '04 ธ.ค. 2569', treatDate: '04 ธ.ค. 2569', verified: 'ยืนยันโดย ICN' },
+          { ward: 'ICU', indicator: 'เชื้อดื้อยา (MDRO)', pathogen: 'CRE (Klebsiella pneumoniae)', foundDate: '09 ธ.ค. 2569', treatDate: '09 ธ.ค. 2569', verified: 'ยืนยันโดย ICN' }
+        ]
+      },
+      'IPD 6B': {
+        hhTotal: '91.0%', rn: 93.4, pn: 90.2, na: 87.6, infections: 1,
+        indicators: [
+          { rank: 1, name: 'VAP (ปอดอักเสบจากเครื่องช่วยหายใจ)', count: 0, target: '0 ราย/เดือน', status: 'ปลอดภัย' },
+          { rank: 2, name: 'CLABSI (ติดเชื้อในกระแสเลือดจากสายสวน)', count: 0, target: '0 ราย/เดือน', status: 'ปลอดภัย' },
+          { rank: 3, name: 'Phlebitis (หลอดเลือดดำอักเสบ)', count: 1, target: '≤ 1 ราย/เดือน', status: 'เฝ้าระวัง' },
+          { rank: 4, name: 'SSI (ติดเชื้อที่แผลผ่าตัด)', count: 0, target: '0 ราย/เดือน', status: 'ปลอดภัย' },
+          { rank: 5, name: 'แผลกดทับระดับ 2 ขึ้นไป', count: 0, target: '0 ราย/เดือน', status: 'ปลอดภัย' },
+          { rank: 6, name: 'CAUTI (ติดเชื้อทางเดินปัสสาวะจากสายสวน)', count: 0, target: '0 ราย/เดือน', status: 'ปลอดภัย' },
+          { rank: 7, name: 'เชื้อดื้อยา (MDRO)', count: 0, target: '0 ราย/เดือน', status: 'ปลอดภัย' }
+        ],
+        cases: [
+          { ward: 'IPD 6B', indicator: 'Phlebitis', pathogen: 'Staphylococcus epidermidis', foundDate: '07 ธ.ค. 2569', treatDate: '07 ธ.ค. 2569', verified: 'ยืนยันโดย ICN' }
+        ]
+      }
+    };
+
+    function getWardPayload(ward) {
+      if (wardData[ward]) return wardData[ward];
+      return {
+        hhTotal: '92.8%', rn: 95.0, pn: 91.5, na: 89.0, infections: 0,
+        indicators: wardData['ALL'].indicators.map(item => ({ ...item, count: 0, status: 'ปลอดภัย' })),
+        cases: []
+      };
+    }
+
+    function selectWard(ward, btnEl) {
+      document.querySelectorAll('.ward-chip').forEach(btn => {
+        btn.setAttribute('aria-pressed', 'false');
+        btn.className = 'ward-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change';
+      });
+      if (btnEl) {
+        btnEl.setAttribute('aria-pressed', 'true');
+        btnEl.className = 'ward-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change';
+      }
+
+      const data = getWardPayload(ward);
+      document.getElementById('kpi-hand-hygiene').textContent = data.hhTotal;
+      document.getElementById('kpi-infections').textContent = data.infections + ' ราย';
+      document.getElementById('hh-rn').textContent = data.rn + '%';
+      document.getElementById('hh-rn-bar').style.width = data.rn + '%';
+      document.getElementById('hh-pn').textContent = data.pn + '%';
+      document.getElementById('hh-pn-bar').style.width = data.pn + '%';
+      document.getElementById('hh-na').textContent = data.na + '%';
+      document.getElementById('hh-na-bar').style.width = data.na + '%';
+
+      const tbody = document.getElementById('indicators-tbody');
+      tbody.innerHTML = data.indicators.map(row => {
+        const badgeClass = row.count === 0
+          ? 'bg-success-container text-on-success-container'
+          : 'bg-warning-container text-on-warning-container';
+        return `
+          <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface">
+              <span data-design-text-token="body-md" class="font-semibold">${row.rank}. ${row.name}</span>
+            </td>
+            <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface tabular-nums">
+              <span data-design-text-token="body-md">${row.count} ราย</span>
+            </td>
+            <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface-variant tabular-nums">
+              <span data-design-text-token="body-md">${row.target}</span>
+            </td>
+            <td class="px-gutter-md py-gutter-sm">
+              <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full font-label text-label-md ${badgeClass}">
+                <span data-design-text-token="label-md">${row.status}</span>
+              </span>
+            </td>
+          </tr>
+        `;
+      }).join('');
+
+      const casesList = document.getElementById('confirmed-cases-list');
+      if (data.cases.length === 0) {
+        casesList.innerHTML = `
+          <div class="p-gutter-lg rounded-md bg-success-container/40 border border-light-outline-variant text-center flex flex-col items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-headline-lg text-success" aria-hidden="true">check_circle</span>
+            <p data-design-text-token="title-md" class="font-title text-title-md text-on-success-container">ไม่พบการติดเชื้อในแผนก ${ward}</p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">ผ่านเกณฑ์มาตรฐาน IPC ประจำเดือนธันวาคม 2569</p>
+          </div>
+        `;
+      } else {
+        casesList.innerHTML = data.cases.map(c => `
+          <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-xs">
+              <span class="font-title text-title-md text-light-on-surface">${c.ward} · ${c.indicator}</span>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-md">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+                ${c.verified}
+              </span>
+            </div>
+            <p class="font-body text-body-md text-light-primary font-semibold">ชนิดเชื้อ: ${c.pathogen}</p>
+            <div class="flex flex-wrap gap-gutter-md font-label text-label-md text-light-on-surface-variant tabular-nums">
+              <span>วันที่พบ: ${c.foundDate}</span>
+              <span>วันที่ให้การรักษา: ${c.treatDate}</span>
+            </div>
+          </div>
+        `).join('');
+      }
+    }
+
+    function openRoleModal() {
+      document.getElementById('role-modal').classList.remove('hidden');
+    }
+    function closeRoleModal() {
+      document.getElementById('role-modal').classList.add('hidden');
+    }
+    function openVideoModal(title) {
+      document.getElementById('video-modal-name').textContent = title;
+      document.getElementById('video-modal').classList.remove('hidden');
+    }
+    function closeVideoModal() {
+      document.getElementById('video-modal').classList.add('hidden');
+    }
+
+    selectWard('ALL', document.querySelector('.ward-chip'));
+  </script>
+
+
+</body></html>

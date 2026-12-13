@@ -1,0 +1,464 @@
+<!DOCTYPE html><html lang="th"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เข้าสู่ระบบและจัดการสิทธิ์ 3 ระดับ — โรงพยาบาลราชธานีหนองแค ICWN</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="138f7abcaf936acd===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#047857',
+        'on-success': '#FFFFFF',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#064E3B',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#005D90',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0077B6',
+        'light-on-primary-container': '#F3F7FF',
+        'light-secondary': '#006B5F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#76F4E0',
+        'light-on-secondary-container': '#005047',
+        'light-tertiary': '#943F00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBCA',
+        'light-on-tertiary-container': '#552100',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FF',
+        'light-on-background': '#181C20',
+        'light-surface': '#F7F9FF',
+        'light-surface-dim': '#D7DAE0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F4F9',
+        'light-surface-container': '#EBEEF4',
+        'light-surface-container-high': '#E6E8EE',
+        'light-surface-container-highest': '#E0E2E8',
+        'light-on-surface': '#181C20',
+        'light-surface-variant': '#DCE3EE',
+        'light-on-surface-variant': '#404850',
+        'light-outline': '#707881',
+        'light-outline-variant': '#BFC7D1',
+        'light-inverse-surface': '#2D3135',
+        'light-inverse-on-surface': '#EEF1F6',
+        'light-inverse-primary': '#94CCFF',
+        'dark-primary': '#94CCFF',
+        'dark-on-primary': '#003352',
+        'dark-primary-container': '#0077B6',
+        'dark-on-primary-container': '#F3F7FF',
+        'dark-secondary': '#59DBC7',
+        'dark-on-secondary': '#003731',
+        'dark-secondary-container': '#005047',
+        'dark-on-secondary-container': '#76F4E0',
+        'dark-tertiary': '#FFB690',
+        'dark-on-tertiary': '#552100',
+        'dark-tertiary-container': '#783200',
+        'dark-on-tertiary-container': '#FFDBCA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101418',
+        'dark-on-background': '#E0E2E8',
+        'dark-surface': '#101418',
+        'dark-surface-dim': '#101418',
+        'dark-surface-bright': '#36393E',
+        'dark-surface-container-lowest': '#0B0F12',
+        'dark-surface-container-low': '#181C20',
+        'dark-surface-container': '#1C2024',
+        'dark-surface-container-high': '#272A2F',
+        'dark-surface-container-highest': '#31353A',
+        'dark-on-surface': '#E0E2E8',
+        'dark-surface-variant': '#404850',
+        'dark-on-surface-variant': '#BFC7D1',
+        'dark-outline': '#8A919B',
+        'dark-outline-variant': '#404850',
+        'dark-inverse-surface': '#E0E2E8',
+        'dark-inverse-on-surface': '#2D3135',
+        'dark-inverse-primary': '#006399',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Prompt"', 'sans-serif'],
+        'headline': ['"Prompt"', 'sans-serif'],
+        'title': ['"Prompt"', 'sans-serif'],
+        'body': ['"Noto Sans Thai"', 'sans-serif'],
+        'label': ['"Noto Sans Thai"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '50px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600&amp;family=Noto+Sans+Thai:wght@400;500;600;700&amp;family=Prompt:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Minimal Auth Header -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-[1360px] mx-auto px-gutter-md lg:px-gutter-lg py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-11 h-11 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">health_and_safety</span>
+          </div>
+          <div>
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">ICWN Ratchathani</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">โรงพยาบาลราชธานีหนองแค · ระบบจัดการสิทธิ์ 3 ระดับ</p>
+          </div>
+        </div>
+
+        <a href="../realtime-dashboard/RealtimeDashboard.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg hover:bg-light-secondary hover:text-light-on-secondary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+          <span data-design-text-token="label-lg">เข้าดูแดชบอร์ดบุคคลทั่วไป</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-[1360px] w-full mx-auto px-gutter-md lg:px-gutter-lg py-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Top Split: Left = 3 Access Levels + Chibi Welcome, Right = Sign-In Card -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+        <!-- Left 7 Cols: 3-Level Access Cards & Chibi Mascot -->
+        <section class="lg:col-span-7 flex flex-col gap-gutter-md">
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col sm:flex-row items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCqysNqUt_QLLQVksUaNvaXUPkfXgW98O2eI6yAuvNcL8pYDQlGmTF8wiv6-7HQq3hGDs4TxQ6scwwDyWajViJTZzSS6ip2VmnpTr9w1DXuLH1MdWnPCAnOaACeayfqY0ci9HUPCpgd9XjMAIWjJ19lMjSOZfJfktSss8oJodZeCTttkRPJEsYr1b2kwlafmIjavGPo_o7jbyuiMRrNYDD4dEOK__TZvuTNgSNcGpJXpsndnqGN-pKomB3TiIg" alt="ตัวการ์ตูนพยาบาล Chibi ต้อนรับเข้าสู่ระบบ ICWN โรงพยาบาลราชธานีหนองแค" class="w-32 h-32 object-cover rounded-md border border-light-outline-variant shrink-0" data-stitch-original-src="219e934b2c468563===../../images/chibi_nurse_welcome.jpg">
+            <div class="flex flex-col gap-gutter-xs text-center sm:text-left">
+              <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">
+                ยินดีต้อนรับสู่ระบบ ICWN โรงพยาบาลราชธานีหนองแค
+              </h1>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                เลือกบทบาทผู้ใช้งานเพื่อเข้าถึงข้อมูลและเครื่องมือตามสิทธิ์ที่กำหนดไว้ทั้ง 3 ระดับอย่างปลอดภัย
+              </p>
+            </div>
+          </div>
+
+          <!-- 3 Interactive Role Cards -->
+          <div class="grid grid-cols-1 gap-gutter-sm">
+            <!-- Level 1: Public -->
+            <button type="button" onclick="selectLoginRole(&#39;PUBLIC&#39;)" id="card-role-public" class="text-left bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md hover:border-light-secondary transition-colors duration-state-change flex items-start justify-between gap-gutter-md">
+              <div class="flex items-start gap-gutter-md">
+                <div class="w-10 h-10 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">public</span>
+                </div>
+                <div>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">1. บุคคลทั่วไป (Public)</p>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">ดูข้อมูลหน้าแดชบอร์ด Real-time และรับชมวิดีโอความรู้การล้างมือได้ทันที</p>
+                </div>
+              </div>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md shrink-0">ไม่ต้องใช้รหัสผ่าน</span>
+            </button>
+
+            <!-- Level 2: ICWN -->
+            <button type="button" onclick="selectLoginRole(&#39;ICWN&#39;)" id="card-role-icwn" class="text-left bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md hover:border-light-primary transition-colors duration-state-change flex items-start justify-between gap-gutter-md">
+              <div class="flex items-start gap-gutter-md">
+                <div class="w-10 h-10 rounded-full bg-light-primary-container/20 text-light-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">edit_document</span>
+                </div>
+                <div>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">2. ICWN (พยาบาล/ตัวแทนหน่วยงาน 10 แผนก)</p>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">ดูแดชบอร์ด ลงข้อมูลตัวชี้วัด KPI ลงข้อมูลการล้างมือ อัปโหลดวิดีโอ และแจ้งพบการติดเชื้อ</p>
+                </div>
+              </div>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-md shrink-0">ลงข้อมูลแผนก</span>
+            </button>
+
+            <!-- Level 3: ICN -->
+            <button type="button" onclick="selectLoginRole(&#39;ICN&#39;)" id="card-role-icn" class="text-left bg-light-surface-container-lowest border-2 border-light-primary rounded-md p-gutter-md transition-colors duration-state-change flex items-start justify-between gap-gutter-md">
+              <div class="flex items-start gap-gutter-md">
+                <div class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">verified_user</span>
+                </div>
+                <div>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-light-primary">3. ICN (พยาบาลควบคุมการติดเชื้อ)</p>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">สิทธิ์ครบทุกส่วน + ยืนยันว่าผู้ป่วยติดเชื้อจริงตามหลัก IPC และจัดการสิทธิ์ผู้ใช้</p>
+                </div>
+              </div>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-md shrink-0">สิทธิ์สูงสุด</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Right 5 Cols: Sign-In Form Card -->
+        <section class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div>
+              <h2 id="login-card-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">เข้าสู่ระบบ (สิทธิ์ ICN)</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">กรอกรหัสผู้ใช้งานของโรงพยาบาลราชธานีหนองแค</p>
+            </div>
+            <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">lock_person</span>
+          </div>
+
+          <form onsubmit="handleLogin(event)" class="flex flex-col gap-gutter-md">
+            <div id="ward-field-wrapper" class="hidden flex-col gap-gutter-xs">
+              <label for="login-ward" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">หน่วยงานประจำ (สำหรับ ICWN)</label>
+              <select id="login-ward" class="rounded-md border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-body text-body-md px-gutter-md py-gutter-sm focus:border-light-primary focus:ring-light-primary">
+                <option value="ER">ER</option>
+                <option value="OPD 1">OPD 1</option>
+                <option value="OPD 2">OPD 2</option>
+                <option value="OPD 4">OPD 4</option>
+                <option value="ICU" selected>ICU</option>
+                <option value="Cath Lab">Cath Lab</option>
+                <option value="OR/ANS">OR/ANS</option>
+                <option value="LR">LR</option>
+                <option value="NS">NS</option>
+                <option value="IPD 6B">IPD 6B</option>
+              </select>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="login-username" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">ชื่อผู้ใช้งาน / รหัสพนักงาน</label>
+              <input id="login-username" type="text" required value="icn.ratchathani" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md px-gutter-md py-gutter-sm focus:border-light-primary focus:ring-light-primary">
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="login-password" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">รหัสผ่าน</label>
+              <div class="relative flex items-center">
+                <input id="login-password" type="password" required value="••••••••" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md px-gutter-md py-gutter-sm pr-12 focus:border-light-primary focus:ring-light-primary">
+                <button type="button" onclick="togglePassword()" aria-label="แสดงหรือซ่อนรหัสผ่าน" class="absolute right-2 p-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+                  <span id="pwd-eye-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+                </button>
+              </div>
+            </div>
+
+            <div id="login-feedback" class="hidden p-gutter-sm rounded-md bg-success-container text-on-success-container font-label text-label-md flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">check_circle</span>
+              <span id="login-feedback-text">เข้าสู่ระบบสำเร็จ กำลังพาไปยังหน้าหลัก...</span>
+            </div>
+
+            <button type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">login</span>
+              <span data-design-text-token="label-lg">เข้าสู่ระบบ</span>
+            </button>
+
+            <a href="../realtime-dashboard/RealtimeDashboard.html" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+              <span data-design-text-token="label-lg">ดูแดชบอร์ดในฐานะบุคคลทั่วไป</span>
+            </a>
+          </form>
+        </section>
+      </div>
+
+      <!-- Role Permissions Matrix & Staff Management (For ICN) -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+          <div>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">ตารางเปรียบเทียบและจัดการสิทธิ์ 3 ระดับ</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">พยาบาล ICN สามารถปรับเปลี่ยนสิทธิ์ผู้ใช้งานของแต่ละหน่วยงานได้โดยตรง</p>
+          </div>
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary/10 text-light-primary font-label text-label-md">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">admin_panel_settings</span>
+            <span data-design-text-token="label-md">จัดการสิทธิ์โดย ICN</span>
+          </span>
+        </div>
+
+        <div class="w-full overflow-x-auto border border-light-outline-variant rounded-md">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+              <tr>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant">ผู้ใช้งาน / หน่วยงาน</th>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant text-center">ดูแดชบอร์ด</th>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant text-center">ลง KPI / ล้างมือ / ติดเชื้อ</th>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant text-center">ยืนยันติดเชื้อ (IPC)</th>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant">ระดับสิทธิ์ปัจจุบัน</th>
+              </tr>
+            </thead>
+            <tbody id="role-table-tbody" class="divide-y divide-light-outline-variant">
+              <!-- Populated dynamically -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface-container-low border-t border-light-outline-variant py-gutter-md px-gutter-md lg:px-gutter-lg">
+      <div class="max-w-[1360px] mx-auto flex flex-wrap items-center justify-between gap-gutter-sm">
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+          งานป้องกันและควบคุมการติดเชื้อ (ICWN / ICN) · โรงพยาบาลราชธานีหนองแค
+        </p>
+        <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">
+          การเข้าถึง 3 ระดับ: บุคคลทั่วไป · ICWN · ICN
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    let selectedRole = 'ICN';
+
+    const staffRoles = [
+      { id: 1, name: 'พว. ศิริพร รักษ์สะอาด', ward: 'ICN กลาง', role: 'ICN' },
+      { id: 2, name: 'พว. กมลชนก ใจดี', ward: 'ICU', role: 'ICWN' },
+      { id: 3, name: 'พว. ปิยะดา สุขสันต์', ward: 'IPD 6B', role: 'ICWN' },
+      { id: 4, name: 'พว. ณัฐธิดา แสงทอง', ward: 'ER', role: 'ICWN' },
+      { id: 5, name: 'ผู้เยี่ยมชมทั่วไป', ward: 'Public Portal', role: 'PUBLIC' }
+    ];
+
+    function selectLoginRole(role) {
+      selectedRole = role;
+      const wardWrapper = document.getElementById('ward-field-wrapper');
+      const cardTitle = document.getElementById('login-card-title');
+      const usernameInput = document.getElementById('login-username');
+
+      document.getElementById('card-role-public').className = 'text-left bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md hover:border-light-secondary transition-colors duration-state-change flex items-start justify-between gap-gutter-md';
+      document.getElementById('card-role-icwn').className = 'text-left bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md hover:border-light-primary transition-colors duration-state-change flex items-start justify-between gap-gutter-md';
+      document.getElementById('card-role-icn').className = 'text-left bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md hover:border-light-primary transition-colors duration-state-change flex items-start justify-between gap-gutter-md';
+
+      if (role === 'PUBLIC') {
+        document.getElementById('card-role-public').className = 'text-left bg-light-surface-container-lowest border-2 border-light-secondary rounded-md p-gutter-md transition-colors duration-state-change flex items-start justify-between gap-gutter-md';
+        cardTitle.textContent = 'เข้าชมในฐานะบุคคลทั่วไป';
+        wardWrapper.classList.add('hidden');
+        wardWrapper.classList.remove('flex');
+        usernameInput.value = 'guest.public';
+      } else if (role === 'ICWN') {
+        document.getElementById('card-role-icwn').className = 'text-left bg-light-surface-container-lowest border-2 border-light-primary rounded-md p-gutter-md transition-colors duration-state-change flex items-start justify-between gap-gutter-md';
+        cardTitle.textContent = 'เข้าสู่ระบบ (สิทธิ์ ICWN)';
+        wardWrapper.classList.remove('hidden');
+        wardWrapper.classList.add('flex');
+        usernameInput.value = 'icwn.icu';
+      } else {
+        document.getElementById('card-role-icn').className = 'text-left bg-light-surface-container-lowest border-2 border-light-primary rounded-md p-gutter-md transition-colors duration-state-change flex items-start justify-between gap-gutter-md';
+        cardTitle.textContent = 'เข้าสู่ระบบ (สิทธิ์ ICN)';
+        wardWrapper.classList.add('hidden');
+        wardWrapper.classList.remove('flex');
+        usernameInput.value = 'icn.ratchathani';
+      }
+    }
+
+    function togglePassword() {
+      const pwd = document.getElementById('login-password');
+      const eye = document.getElementById('pwd-eye-icon');
+      if (pwd.type === 'password') {
+        pwd.type = 'text';
+        eye.textContent = 'visibility_off';
+      } else {
+        pwd.type = 'password';
+        eye.textContent = 'visibility';
+      }
+    }
+
+    function handleLogin(e) {
+      e.preventDefault();
+      const fb = document.getElementById('login-feedback');
+      const fbText = document.getElementById('login-feedback-text');
+      fbText.textContent = 'เข้าสู่ระบบด้วยสิทธิ์ ' + selectedRole + ' เรียบร้อยแล้ว';
+      fb.classList.remove('hidden');
+    }
+
+    function changeUserRole(id, newRole) {
+      const u = staffRoles.find(item => item.id === id);
+      if (u) {
+        u.role = newRole;
+        renderRoleTable();
+      }
+    }
+
+    function renderRoleTable() {
+      const tbody = document.getElementById('role-table-tbody');
+      const checkIcon = '<span class="material-symbols-outlined text-success text-title-md" aria-hidden="true">check_circle</span>';
+      const lockIcon = '<span class="material-symbols-outlined text-light-on-surface-variant text-title-md" aria-hidden="true">remove</span>';
+
+      tbody.innerHTML = staffRoles.map(u => {
+        const canEnter = u.role === 'ICWN' || u.role === 'ICN';
+        const canConfirm = u.role === 'ICN';
+        return `
+          <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <td class="px-gutter-md py-gutter-sm">
+              <p class="font-title text-title-md text-light-on-surface">${u.name}</p>
+              <p class="font-body text-body-md text-light-on-surface-variant">${u.ward}</p>
+            </td>
+            <td class="px-gutter-md py-gutter-sm text-center">${checkIcon}</td>
+            <td class="px-gutter-md py-gutter-sm text-center">${canEnter ? checkIcon : lockIcon}</td>
+            <td class="px-gutter-md py-gutter-sm text-center">${canConfirm ? checkIcon : lockIcon}</td>
+            <td class="px-gutter-md py-gutter-sm">
+              <select aria-label="เปลี่ยนสิทธิ์ ${u.name}" onchange="changeUserRole(${u.id}, this.value)" class="rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-label text-label-md px-gutter-md py-gutter-xs focus:border-light-primary focus:ring-light-primary">
+                <option value="PUBLIC" ${u.role === 'PUBLIC' ? 'selected' : ''}>1. บุคคลทั่วไป</option>
+                <option value="ICWN" ${u.role === 'ICWN' ? 'selected' : ''}>2. ICWN</option>
+                <option value="ICN" ${u.role === 'ICN' ? 'selected' : ''}>3. ICN</option>
+              </select>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    renderRoleTable();
+  </script>
+
+
+</body></html>

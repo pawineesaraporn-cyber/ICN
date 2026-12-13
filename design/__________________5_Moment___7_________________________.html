@@ -1,0 +1,589 @@
+<!DOCTYPE html><html lang="th"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ประเมินการล้างมือและอัปโหลดวิดีโอ — โรงพยาบาลราชธานีหนองแค ICWN</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="138f7abcaf936acd===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#047857',
+        'on-success': '#FFFFFF',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#064E3B',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#005D90',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0077B6',
+        'light-on-primary-container': '#F3F7FF',
+        'light-secondary': '#006B5F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#76F4E0',
+        'light-on-secondary-container': '#005047',
+        'light-tertiary': '#943F00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBCA',
+        'light-on-tertiary-container': '#552100',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FF',
+        'light-on-background': '#181C20',
+        'light-surface': '#F7F9FF',
+        'light-surface-dim': '#D7DAE0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F4F9',
+        'light-surface-container': '#EBEEF4',
+        'light-surface-container-high': '#E6E8EE',
+        'light-surface-container-highest': '#E0E2E8',
+        'light-on-surface': '#181C20',
+        'light-surface-variant': '#DCE3EE',
+        'light-on-surface-variant': '#404850',
+        'light-outline': '#707881',
+        'light-outline-variant': '#BFC7D1',
+        'light-inverse-surface': '#2D3135',
+        'light-inverse-on-surface': '#EEF1F6',
+        'light-inverse-primary': '#94CCFF',
+        'dark-primary': '#94CCFF',
+        'dark-on-primary': '#003352',
+        'dark-primary-container': '#0077B6',
+        'dark-on-primary-container': '#F3F7FF',
+        'dark-secondary': '#59DBC7',
+        'dark-on-secondary': '#003731',
+        'dark-secondary-container': '#005047',
+        'dark-on-secondary-container': '#76F4E0',
+        'dark-tertiary': '#FFB690',
+        'dark-on-tertiary': '#552100',
+        'dark-tertiary-container': '#783200',
+        'dark-on-tertiary-container': '#FFDBCA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101418',
+        'dark-on-background': '#E0E2E8',
+        'dark-surface': '#101418',
+        'dark-surface-dim': '#101418',
+        'dark-surface-bright': '#36393E',
+        'dark-surface-container-lowest': '#0B0F12',
+        'dark-surface-container-low': '#181C20',
+        'dark-surface-container': '#1C2024',
+        'dark-surface-container-high': '#272A2F',
+        'dark-surface-container-highest': '#31353A',
+        'dark-on-surface': '#E0E2E8',
+        'dark-surface-variant': '#404850',
+        'dark-on-surface-variant': '#BFC7D1',
+        'dark-outline': '#8A919B',
+        'dark-outline-variant': '#404850',
+        'dark-inverse-surface': '#E0E2E8',
+        'dark-inverse-on-surface': '#2D3135',
+        'dark-inverse-primary': '#006399',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Prompt"', 'sans-serif'],
+        'headline': ['"Prompt"', 'sans-serif'],
+        'title': ['"Prompt"', 'sans-serif'],
+        'body': ['"Noto Sans Thai"', 'sans-serif'],
+        'label': ['"Noto Sans Thai"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '50px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600&amp;family=Noto+Sans+Thai:wght@400;500;600;700&amp;family=Prompt:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top App Shell Header (Matches RealtimeDashboard.html) -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-[1360px] mx-auto px-gutter-md lg:px-gutter-lg py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-md">
+        <!-- Brand & Hospital Identity -->
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-11 h-11 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">health_and_safety</span>
+          </div>
+          <div>
+            <div class="flex items-center gap-gutter-sm flex-wrap">
+              <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">ICWN Ratchathani</span>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">clean_hands</span>
+                <span data-design-text-token="label-md">สิทธิ์: ICWN / ICN</span>
+              </span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">โรงพยาบาลราชธานีหนองแค · ระบบเฝ้าระวังการติดเชื้อ</p>
+          </div>
+        </div>
+
+        <!-- Primary Navigation (Desktop & Tablet) -->
+        <nav aria-label="เมนูหลัก" class="hidden md:flex items-center gap-gutter-xs bg-light-surface-container-low p-gutter-xs rounded-full border border-light-outline-variant">
+          <a href="../realtime-dashboard/RealtimeDashboard.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg">แดชบอร์ด Real-time</span>
+          </a>
+          <a href="../infection-kpi-entry/InfectionKpiEntry.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit_note</span>
+            <span data-design-text-token="label-lg">บันทึกตัวชี้วัด</span>
+          </a>
+          <a href="#hand-hygiene-page" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">clean_hands</span>
+            <span data-design-text-token="label-lg">ล้างมือ &amp; วิดีโอ</span>
+          </a>
+        </nav>
+
+        <!-- Primary Header Action -->
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#video-upload-section" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md lg:px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">video_call</span>
+            <span data-design-text-token="label-lg">อัปโหลดวิดีโอใหม่</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="hand-hygiene-page" class="flex-1 max-w-[1360px] w-full mx-auto px-gutter-md lg:px-gutter-lg py-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Hero Banner with 2D Chibi Hand Washing Mascot -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
+        <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">soap</span>
+              <span data-design-text-token="label-md">ประเมินรายเดือน · 5 Moment &amp; 7 ขั้นตอน</span>
+            </span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">รอบเดือนธันวาคม 2569</span>
+          </div>
+
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+            ประเมินการล้างมือเจ้าหน้าที่และคลังวิดีโอสาธิต
+          </h1>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+            บันทึกผลการสังเกตการล้างมือของเจ้าหน้าที่ในหน่วยงาน แยกตามตำแหน่ง (พยาบาลวิชาชีพ ผู้ช่วยพยาบาล พนักงานช่วยเหลือผู้ป่วย) พร้อมคำนวณเปอร์เซ็นต์รายแผนก สรุปรายปี และอัปโหลดวิดีโอเก็บไว้รับชมย้อนหลัง
+          </p>
+
+          <!-- Department & Yearly Quick Stats -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-md">
+            <div class="bg-light-surface-container-low rounded-md p-gutter-md border border-light-outline-variant">
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">พยาบาลวิชาชีพ (RN)</p>
+              <p id="stat-rn" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">94.8%</p>
+            </div>
+            <div class="bg-light-surface-container-low rounded-md p-gutter-md border border-light-outline-variant">
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">ผู้ช่วยพยาบาล (PN)</p>
+              <p id="stat-pn" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-secondary tabular-nums">91.2%</p>
+            </div>
+            <div class="bg-light-surface-container-low rounded-md p-gutter-md border border-light-outline-variant">
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">พนักงานช่วยเหลือผู้ป่วย</p>
+              <p id="stat-na" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-tertiary tabular-nums">88.5%</p>
+            </div>
+            <div class="bg-success-container/50 rounded-md p-gutter-md border border-light-outline-variant">
+              <p data-design-text-token="label-md" class="font-label text-label-md text-on-success-container">สรุปรายปี 2569</p>
+              <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-success tabular-nums">90.8%</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-4 flex flex-col items-center justify-center bg-light-secondary-container/30 rounded-md p-gutter-md border border-light-outline-variant gap-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDhcur8Do5cvbSLu77gy1KcR9JBgfOlAB9TvsKDnlns_MOFk1IkVi55SBkPpzYnVmkAL8nURNJSuNnKRp1IEw8MSCEioQvD6dmlUptJUnifCoTGIapLtBMvfhlpa0k-2a9GCZzzkN8VTAAF-jSBhfxd4ZsN8Ob3y2rEA4HaJtNxus3zx1rFDmqO59vJqh4cJI4cCK--jk9h8DPgr5IV81jNNlBikmKn4fI0wedCKsJQbMBpUohw1iiMNDppmg" alt="ตัวการ์ตูนพยาบาล Chibi ล้างมือ 7 ขั้นตอนอย่างถูกวิธี" class="w-44 h-44 lg:w-48 lg:h-48 object-cover rounded-md border border-light-outline-variant" data-stitch-original-src="1f201a9e5d1ae3c8===../../images/chibi_hand_washing.jpg">
+          <p data-design-text-token="title-md" class="font-title text-title-md text-light-secondary text-center">ล้างมือครบ 7 ขั้นตอน ลดเชื้อดื้อยา</p>
+        </div>
+      </section>
+
+      <!-- Two-Column Workspace: Left = 5 Moments & 7 Steps Audit Form, Right = Ward % & Annual Summary -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+        <!-- Left 7 Cols: Hand Hygiene Audit Form -->
+        <section class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <div>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">1. แบบประเมินการล้างมือเจ้าหน้าที่ (รายเดือน)</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">เลือกหน่วยงาน ตำแหน่งเจ้าหน้าที่ และติ๊กหัวข้อที่ปฏิบัติถูกต้อง</p>
+            </div>
+            <div id="audit-toast" class="hidden inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-md">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">check_circle</span>
+              <span id="audit-toast-text" data-design-text-token="label-md">บันทึกผลประเมินแล้ว</span>
+            </div>
+          </div>
+
+          <form onsubmit="submitAudit(event)" class="flex flex-col gap-gutter-md">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="audit-ward" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">หน่วยงาน (10 แผนก)</label>
+                <select id="audit-ward" class="rounded-md border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-body text-body-md px-gutter-sm py-gutter-sm focus:border-light-primary focus:ring-light-primary">
+                  <option value="ICU">ICU</option>
+                  <option value="ER">ER</option>
+                  <option value="OPD 1">OPD 1</option>
+                  <option value="OPD 2">OPD 2</option>
+                  <option value="OPD 4">OPD 4</option>
+                  <option value="Cath Lab">Cath Lab</option>
+                  <option value="OR/ANS">OR/ANS</option>
+                  <option value="LR">LR</option>
+                  <option value="NS">NS</option>
+                  <option value="IPD 6B">IPD 6B</option>
+                </select>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="audit-role" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">ตำแหน่งเจ้าหน้าที่</label>
+                <select id="audit-role" class="rounded-md border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-body text-body-md px-gutter-sm py-gutter-sm focus:border-light-primary focus:ring-light-primary">
+                  <option value="พยาบาลวิชาชีพ">พยาบาลวิชาชีพ</option>
+                  <option value="ผู้ช่วยพยาบาล">ผู้ช่วยพยาบาล</option>
+                  <option value="พนักงานช่วยเหลือผู้ป่วย">พนักงานช่วยเหลือผู้ป่วย</option>
+                </select>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="audit-staff" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">ชื่อเจ้าหน้าที่ที่รับการประเมิน</label>
+                <input id="audit-staff" type="text" required value="พว. กมลชนก ใจดี" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md px-gutter-sm py-gutter-sm focus:border-light-primary focus:ring-light-primary">
+              </div>
+            </div>
+
+            <!-- 5 Moments Checklist -->
+            <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">5 Moments for Hand Hygiene</h3>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+                <label class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface cursor-pointer">
+                  <input type="checkbox" checked class="moment-cb rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+                  <span>1. ก่อนสัมผัสผู้ป่วย</span>
+                </label>
+                <label class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface cursor-pointer">
+                  <input type="checkbox" checked class="moment-cb rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+                  <span>2. ก่อนทำหัตถการสะอาด/ปลอดเชื้อ</span>
+                </label>
+                <label class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface cursor-pointer">
+                  <input type="checkbox" checked class="moment-cb rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+                  <span>3. หลังสัมผัสสารคัดหลั่งผู้ป่วย</span>
+                </label>
+                <label class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface cursor-pointer">
+                  <input type="checkbox" checked class="moment-cb rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+                  <span>4. หลังสัมผัสผู้ป่วย</span>
+                </label>
+                <label class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface cursor-pointer sm:col-span-2">
+                  <input type="checkbox" checked class="moment-cb rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+                  <span>5. หลังสัมผัสสิ่งแวดล้อมรอบตัวผู้ป่วย</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- 7 Steps Checklist -->
+            <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-secondary">การล้างมือ 7 ขั้นตอน</h3>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+                <label class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface cursor-pointer">
+                  <input type="checkbox" checked class="step-cb rounded-sm border-light-outline text-light-secondary focus:ring-light-secondary">
+                  <span>1. ฝ่ามือถูกัน</span>
+                </label>
+                <label class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface cursor-pointer">
+                  <input type="checkbox" checked class="step-cb rounded-sm border-light-outline text-light-secondary focus:ring-light-secondary">
+                  <span>2. ฝ่ามือถูหลังมือและซอกนิ้ว</span>
+                </label>
+                <label class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface cursor-pointer">
+                  <input type="checkbox" checked class="step-cb rounded-sm border-light-outline text-light-secondary focus:ring-light-secondary">
+                  <span>3. ฝ่ามือถูฝ่ามือและซอกนิ้ว</span>
+                </label>
+                <label class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface cursor-pointer">
+                  <input type="checkbox" checked class="step-cb rounded-sm border-light-outline text-light-secondary focus:ring-light-secondary">
+                  <span>4. หลังนิ้วมือถูฝ่ามือ</span>
+                </label>
+                <label class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface cursor-pointer">
+                  <input type="checkbox" checked class="step-cb rounded-sm border-light-outline text-light-secondary focus:ring-light-secondary">
+                  <span>5. ถูนิ้วหัวแม่มือโดยรอบ</span>
+                </label>
+                <label class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface cursor-pointer">
+                  <input type="checkbox" checked class="step-cb rounded-sm border-light-outline text-light-secondary focus:ring-light-secondary">
+                  <span>6. ปลายนิ้วมือถูขวางฝ่ามือ</span>
+                </label>
+                <label class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface cursor-pointer sm:col-span-2">
+                  <input type="checkbox" checked class="step-cb rounded-sm border-light-outline text-light-secondary focus:ring-light-secondary">
+                  <span>7. ถูรอบข้อมือ</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="flex justify-end">
+              <button type="submit" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">task_alt</span>
+                <span data-design-text-token="label-lg">บันทึกผลประเมินการล้างมือ</span>
+              </button>
+            </div>
+          </form>
+        </section>
+
+        <!-- Right 5 Cols: Ward Percentage & Annual Summary -->
+        <section class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">สรุปเปอร์เซ็นต์รายแผนก &amp; รายปี</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">คิดเป็นเปอร์เซ็นต์แยกหน่วยงานและเฉลี่ยรายปี 2569</p>
+            </div>
+            <span class="material-symbols-outlined text-light-secondary text-headline-md" aria-hidden="true">leaderboard</span>
+          </div>
+
+          <div class="border border-light-outline-variant rounded-md overflow-hidden">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                <tr>
+                  <th scope="col" class="px-gutter-sm py-gutter-sm font-label text-label-md text-light-on-surface-variant">แผนก</th>
+                  <th scope="col" class="px-gutter-sm py-gutter-sm font-label text-label-md text-light-on-surface-variant text-right">ธ.ค. 69</th>
+                  <th scope="col" class="px-gutter-sm py-gutter-sm font-label text-label-md text-light-on-surface-variant text-right">เฉลี่ยทั้งปี</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant">
+                <tr><td class="px-gutter-sm py-gutter-xs font-body text-body-md">OR/ANS</td><td class="px-gutter-sm py-gutter-xs text-right font-body text-body-md text-success tabular-nums">96.0%</td><td class="px-gutter-sm py-gutter-xs text-right font-body text-body-md tabular-nums">94.8%</td></tr>
+                <tr><td class="px-gutter-sm py-gutter-xs font-body text-body-md">ICU</td><td class="px-gutter-sm py-gutter-xs text-right font-body text-body-md text-success tabular-nums">95.2%</td><td class="px-gutter-sm py-gutter-xs text-right font-body text-body-md tabular-nums">94.1%</td></tr>
+                <tr><td class="px-gutter-sm py-gutter-xs font-body text-body-md">Cath Lab</td><td class="px-gutter-sm py-gutter-xs text-right font-body text-body-md text-success tabular-nums">94.6%</td><td class="px-gutter-sm py-gutter-xs text-right font-body text-body-md tabular-nums">93.2%</td></tr>
+                <tr><td class="px-gutter-sm py-gutter-xs font-body text-body-md">LR</td><td class="px-gutter-sm py-gutter-xs text-right font-body text-body-md text-success tabular-nums">93.4%</td><td class="px-gutter-sm py-gutter-xs text-right font-body text-body-md tabular-nums">91.9%</td></tr>
+                <tr><td class="px-gutter-sm py-gutter-xs font-body text-body-md">OPD 1</td><td class="px-gutter-sm py-gutter-xs text-right font-body text-body-md text-success tabular-nums">93.0%</td><td class="px-gutter-sm py-gutter-xs text-right font-body text-body-md tabular-nums">91.5%</td></tr>
+                <tr><td class="px-gutter-sm py-gutter-xs font-body text-body-md">OPD 2</td><td class="px-gutter-sm py-gutter-xs text-right font-body text-body-md text-success tabular-nums">92.2%</td><td class="px-gutter-sm py-gutter-xs text-right font-body text-body-md tabular-nums">90.7%</td></tr>
+                <tr><td class="px-gutter-sm py-gutter-xs font-body text-body-md">NS</td><td class="px-gutter-sm py-gutter-xs text-right font-body text-body-md text-success tabular-nums">91.8%</td><td class="px-gutter-sm py-gutter-xs text-right font-body text-body-md tabular-nums">90.2%</td></tr>
+                <tr><td class="px-gutter-sm py-gutter-xs font-body text-body-md">ER</td><td class="px-gutter-sm py-gutter-xs text-right font-body text-body-md text-success tabular-nums">91.5%</td><td class="px-gutter-sm py-gutter-xs text-right font-body text-body-md tabular-nums">89.8%</td></tr>
+                <tr><td class="px-gutter-sm py-gutter-xs font-body text-body-md">IPD 6B</td><td class="px-gutter-sm py-gutter-xs text-right font-body text-body-md text-success tabular-nums">91.0%</td><td class="px-gutter-sm py-gutter-xs text-right font-body text-body-md tabular-nums">89.5%</td></tr>
+                <tr><td class="px-gutter-sm py-gutter-xs font-body text-body-md">OPD 4</td><td class="px-gutter-sm py-gutter-xs text-right font-body text-body-md text-success tabular-nums">90.8%</td><td class="px-gutter-sm py-gutter-xs text-right font-body text-body-md tabular-nums">89.1%</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+
+      <!-- Video Upload & Playback Library -->
+      <section id="video-upload-section" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
+          <!-- Upload Form -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <div>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">2. อัปโหลดวิดีโอลงแอป (เก็บไว้ดูย้อนหลังได้)</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">อัปโหลดคลิปสาธิตการล้างมือ 5 Moment หรือ 7 ขั้นตอนของหน่วยงานเพื่อเก็บไว้ในคลังวิดีโอ</p>
+            </div>
+
+            <form onsubmit="uploadVideo(event)" class="flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="video-title" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">ชื่อวิดีโอ *</label>
+                  <input id="video-title" type="text" required placeholder="เช่น สาธิต 7 ขั้นตอน แผนก ER" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md px-gutter-md py-gutter-sm focus:border-light-primary focus:ring-light-primary">
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="video-ward" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">หน่วยงานที่อัปโหลด</label>
+                  <select id="video-ward" class="rounded-md border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-body text-body-md px-gutter-md py-gutter-sm focus:border-light-primary focus:ring-light-primary">
+                    <option value="ICN กลาง">ICN กลาง</option>
+                    <option value="ICU">ICU</option>
+                    <option value="ER">ER</option>
+                    <option value="IPD 6B">IPD 6B</option>
+                    <option value="OR/ANS">OR/ANS</option>
+                  </select>
+                </div>
+              </div>
+
+              <label for="video-file" class="border-2 border-dashed border-light-outline-variant rounded-md p-gutter-md bg-light-surface-container-low hover:border-light-primary transition-colors duration-state-change cursor-pointer flex flex-col items-center justify-center gap-gutter-xs text-center">
+                <span class="material-symbols-outlined text-headline-lg text-light-primary" aria-hidden="true">cloud_upload</span>
+                <span id="video-file-label" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">คลิกเพื่อเลือกไฟล์วิดีโอ (.mp4, .mov)</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">วิดีโอที่อัปโหลดจะถูกบันทึกและเปิดรับชมได้ทันทีด้านล่าง</span>
+                <input id="video-file" type="file" accept="video/*" class="sr-only" onchange="updateFileName(this)">
+              </label>
+
+              <div class="flex justify-end">
+                <button type="submit" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">upload</span>
+                  <span data-design-text-token="label-lg">อัปโหลดและบันทึกวิดีโอ</span>
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- 2D Chibi Video Guide Mascot -->
+          <div class="lg:col-span-5 flex flex-col items-center justify-center bg-light-tertiary-container/30 rounded-md p-gutter-md border border-light-outline-variant gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAes93JbeuZgWSl7MU0CWy4MqsRA9flreVkbomiNebDceGPKFcAXSPNstoC4fkvcGoV_FBRVRdElq6GwLI41wbVd4V79rgmDABp3r__oTu2fZxV2OZ5lH2MfKMd-WkQgfGKvbNnQhNG-SQ-5cJEm0jk80AUWfAXV-Ab51E3t63X9uGIEOJywi4MLU_IfaocYEEdCEyZ1DKcbTK6zPzh7x5cVxNEWt1HSOtDqyXT9H30KPkLaJt9cxtDZFde" alt="ตัวการ์ตูนพยาบาล Chibi แนะนำการอัปโหลดและรับชมวิดีโอ" class="w-full max-w-sm h-48 object-cover rounded-md border border-light-outline-variant" data-stitch-original-src="d707abaa690e80b2===../../images/chibi_video_guide.jpg">
+            <p data-design-text-token="title-md" class="font-title text-title-md text-light-tertiary text-center">บันทึกคลิปฝึกอบรมเก็บไว้ดูย้อนหลังได้ตลอด</p>
+          </div>
+        </div>
+
+        <!-- Saved Video Grid -->
+        <div class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-md">
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">คลังวิดีโอที่อัปโหลดแล้ว</h3>
+          <div id="saved-videos-grid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
+            <!-- Rendered via JS -->
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer (Matches RealtimeDashboard.html) -->
+    <footer class="bg-light-surface-container-low border-t border-light-outline-variant py-gutter-md px-gutter-md lg:px-gutter-lg">
+      <div class="max-w-[1360px] mx-auto flex flex-wrap items-center justify-between gap-gutter-sm">
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+          งานป้องกันและควบคุมการติดเชื้อ (ICWN / ICN) · โรงพยาบาลราชธานีหนองแค
+        </p>
+        <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">
+          การเข้าถึง 3 ระดับ: บุคคลทั่วไป · ICWN · ICN
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Video Playback Modal -->
+  <div id="video-player-modal" class="hidden fixed inset-0 z-50 bg-light-inverse-surface/60 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="player-modal-title">
+    <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg max-w-xl w-full p-gutter-lg shadow-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h3 id="player-modal-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">กำลังเล่นวิดีโอ</h3>
+        <button type="button" onclick="closePlayerModal()" aria-label="ปิดวิดีโอ" class="w-9 h-9 rounded-full bg-light-surface-container flex items-center justify-center text-light-on-surface hover:bg-light-surface-container-high">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="bg-light-inverse-surface rounded-md h-64 flex flex-col items-center justify-center gap-gutter-sm text-light-inverse-on-surface p-gutter-md text-center">
+        <span class="material-symbols-outlined text-display-lg text-light-secondary-container" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_circle</span>
+        <p id="player-video-name" data-design-text-token="title-md" class="font-title text-title-md">สาธิตการล้างมือ 7 ขั้นตอน</p>
+        <p data-design-text-token="body-md" class="font-body text-body-md opacity-80">วิดีโอที่บันทึกไว้ในระบบพร้อมรับชมย้อนหลัง</p>
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="d707abaa690e80b2===../../images/chibi_video_guide.jpg|||1f201a9e5d1ae3c8===../../images/chibi_hand_washing.jpg|||219e934b2c468563===../../images/chibi_nurse_welcome.jpg|||d707abaa690e80b2===../../images/chibi_video_guide.jpg">
+    const savedVideos = [
+      { title: 'สาธิตการล้างมือ 7 ขั้นตอน', ward: 'ICN กลาง', duration: '02:45', img: 'https://lh3.googleusercontent.com/aida/ALJJyrAes93JbeuZgWSl7MU0CWy4MqsRA9flreVkbomiNebDceGPKFcAXSPNstoC4fkvcGoV_FBRVRdElq6GwLI41wbVd4V79rgmDABp3r__oTu2fZxV2OZ5lH2MfKMd-WkQgfGKvbNnQhNG-SQ-5cJEm0jk80AUWfAXV-Ab51E3t63X9uGIEOJywi4MLU_IfaocYEEdCEyZ1DKcbTK6zPzh7x5cVxNEWt1HSOtDqyXT9H30KPkLaJt9cxtDZFde' },
+      { title: '5 Moments ในหอผู้ป่วย ICU', ward: 'ICU', duration: '03:18', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDhcur8Do5cvbSLu77gy1KcR9JBgfOlAB9TvsKDnlns_MOFk1IkVi55SBkPpzYnVmkAL8nURNJSuNnKRp1IEw8MSCEioQvD6dmlUptJUnifCoTGIapLtBMvfhlpa0k-2a9GCZzzkN8VTAAF-jSBhfxd4ZsN8Ob3y2rEA4HaJtNxus3zx1rFDmqO59vJqh4cJI4cCK--jk9h8DPgr5IV81jNNlBikmKn4fI0wedCKsJQbMBpUohw1iiMNDppmg' },
+      { title: 'แนวทางป้องกันเชื้อดื้อยา (MDRO)', ward: 'ICN กลาง', duration: '04:10', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCqysNqUt_QLLQVksUaNvaXUPkfXgW98O2eI6yAuvNcL8pYDQlGmTF8wiv6-7HQq3hGDs4TxQ6scwwDyWajViJTZzSS6ip2VmnpTr9w1DXuLH1MdWnPCAnOaACeayfqY0ci9HUPCpgd9XjMAIWjJ19lMjSOZfJfktSss8oJodZeCTttkRPJEsYr1b2kwlafmIjavGPo_o7jbyuiMRrNYDD4dEOK__TZvuTNgSNcGpJXpsndnqGN-pKomB3TiIg' }
+    ];
+
+    function renderVideos() {
+      const grid = document.getElementById('saved-videos-grid');
+      grid.innerHTML = savedVideos.map(v => `
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-low border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative">
+              <img src="${v.img}" alt="${v.title}" class="w-full h-40 object-cover" />
+              <span class="absolute bottom-2 right-2 px-gutter-sm py-gutter-xs rounded-sm bg-light-inverse-surface text-light-inverse-on-surface font-mono text-mono-md tabular-nums">${v.duration}</span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-xs">
+              <h4 class="font-title text-title-md text-light-on-surface">${v.title}</h4>
+              <p class="font-body text-body-md text-light-on-surface-variant">อัปโหลดโดย: ${v.ward}</p>
+            </div>
+          </div>
+          <footer class="p-gutter-md pt-0 flex justify-end">
+            <button type="button" onclick="openPlayerModal('${v.title} (${v.duration})')" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_arrow</span>
+              <span>รับชมวิดีโอ</span>
+            </button>
+          </footer>
+        </article>
+      `).join('');
+    }
+
+    function submitAudit(e) {
+      e.preventDefault();
+      const ward = document.getElementById('audit-ward').value;
+      const role = document.getElementById('audit-role').value;
+      const staff = document.getElementById('audit-staff').value;
+      const toast = document.getElementById('audit-toast');
+      document.getElementById('audit-toast-text').textContent = 'บันทึกผลประเมิน ' + staff + ' (' + role + ' · ' + ward + ') แล้ว';
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 3500);
+    }
+
+    function updateFileName(input) {
+      if (input.files && input.files[0]) {
+        document.getElementById('video-file-label').textContent = 'เลือกไฟล์แล้ว: ' + input.files[0].name;
+      }
+    }
+
+    function uploadVideo(e) {
+      e.preventDefault();
+      const title = document.getElementById('video-title').value.trim();
+      const ward = document.getElementById('video-ward').value;
+      if (!title) return;
+      savedVideos.unshift({
+        title,
+        ward,
+        duration: '01:50',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrAes93JbeuZgWSl7MU0CWy4MqsRA9flreVkbomiNebDceGPKFcAXSPNstoC4fkvcGoV_FBRVRdElq6GwLI41wbVd4V79rgmDABp3r__oTu2fZxV2OZ5lH2MfKMd-WkQgfGKvbNnQhNG-SQ-5cJEm0jk80AUWfAXV-Ab51E3t63X9uGIEOJywi4MLU_IfaocYEEdCEyZ1DKcbTK6zPzh7x5cVxNEWt1HSOtDqyXT9H30KPkLaJt9cxtDZFde'
+      });
+      document.getElementById('video-title').value = '';
+      document.getElementById('video-file-label').textContent = 'คลิกเพื่อเลือกไฟล์วิดีโอ (.mp4, .mov)';
+      renderVideos();
+    }
+
+    function openPlayerModal(name) {
+      document.getElementById('player-video-name').textContent = name;
+      document.getElementById('video-player-modal').classList.remove('hidden');
+    }
+
+    function closePlayerModal() {
+      document.getElementById('video-player-modal').classList.add('hidden');
+    }
+
+    renderVideos();
+  </script>
+
+
+</body></html>

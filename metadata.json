@@ -1,0 +1,6 @@
+{
+  "name": "ICWN Ratchathani",
+  "description": "ระบบเฝ้าระวังการติดเชื้อ งานป้องกันและควบคุมการติดเชื้อ (ICWN / ICN) โรงพยาบาลราชธานีหนองแค",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
